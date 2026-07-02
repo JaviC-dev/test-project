@@ -1,0 +1,3 @@
+Wordle Programación es un proyecto en crecimiento cuyo objetivo es desarrollar una versión personalizada del clásico juego Wordle, utilizando exclusivamente palabras relacionadas con la programación: conceptos, tecnologías, lenguajes, estructuras de datos y más.
+
+Este repositorio comienza con una página web sencilla, que sirve como base visual del proyecto. A medida que avance el desarrollo, se irán incorporando nuevas funcionalidades hasta construir un juego completo, interactivo y educativo.
